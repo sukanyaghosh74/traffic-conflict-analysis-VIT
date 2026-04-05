@@ -70,7 +70,7 @@ Traffic violations exhibited a clear increasing trend during peak hours, indicat
 
 The computed risk scores revealed distinct high-risk intervals. The most dangerous time period was identified as:
 
-17:30 - 17:45
+18:05
 
 This interval recorded the highest composite risk score, indicating a convergence of multiple unsafe behaviors.
 
