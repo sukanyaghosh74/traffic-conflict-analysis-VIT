@@ -3,7 +3,7 @@
 
 ## Overview
 
-This project analyzes traffic violations and conflict behavior using simulated but realistic traffic data.
+This project analyzes traffic violations and conflict behavior using limited but real world traffic data near Vellore Institute of Technology.
 
 ## Objective
 
@@ -11,7 +11,7 @@ To study illegal movements such as signal violations, wrong-way driving, and nea
 
 ## Methodology
 
-* Synthetic dataset generation
+* Dataset generation
 * Time-based traffic observation simulation
 * Data analysis using Python (pandas, matplotlib)
 
